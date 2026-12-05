@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Spectrum (Supabase)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=SUPABASE_URL=https://zdusfqwrxttzrmvpfqnl.supabase.co",
+        "--dart-define=SUPABASE_ANON_KEY=sb_publishable_bCCD9eyMbicI3IIvWYwNbg_PMHnz7pB"
+      ]
+    }
+  ]
+}

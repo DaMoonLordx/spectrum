@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Solo con CON_NOTIFICACIONES=1 (para tu propio celular: Play Protect bloquea los
+         APK compartidos que traen este servicio). Detecta YouTube Music, Apple Music, etc. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application>
+        <service
+            android:name=".NowPlayingListener"
+            android:exported="true"
+            android:label="Spectrum"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>
