@@ -1,48 +1,145 @@
-<!-- Asunto sugerido: Recupera tu contraseña de Spectrum: (el código)
-     Pégalo en Supabase → Authentication → Emails (Email Templates) → "Reset password". -->
+<!--
+  Plantilla de correo para recuperación de contraseña de Spectrum.
+
+  Uso:
+  - Se utiliza en Supabase Authentication.
+  - Debe pegarse en Email Templates → Reset password.
+  - {{ .Token }} muestra automáticamente el código de recuperación.
+  - {{ .Email }} muestra el correo del destinatario.
+
+  Asunto sugerido:
+  Recupera tu contraseña de Spectrum: {{ .Token }}
+-->
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark light">
-<title>Spectrum</title>
+  <!-- Configuración básica del documento -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Compatibilidad con clientes de correo que soportan tema claro/oscuro -->
+  <meta name="color-scheme" content="dark light">
+
+  <title>Spectrum</title>
 </head>
+
 <body style="margin:0;padding:0;background-color:#0b0617;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#0b0617;padding:28px 12px;">
-  <tr><td align="center">
-    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background-color:#160d2b;border:1px solid #2e1d57;border-radius:28px;overflow:hidden;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
-      <!-- Cabecera con degradado -->
-      <tr><td align="center" style="background-color:#8b5cf6;background-image:linear-gradient(135deg,#8b5cf6 0%,#ff3cac 100%);padding:30px 24px;">
-        <div style="font-size:30px;font-weight:800;letter-spacing:1px;color:#ffffff;">Spectrum</div>
-        <div style="font-size:13px;color:#f3e8ff;margin-top:4px;">Conecta con quien vibra en tu frecuencia</div>
-      </td></tr>
-      <!-- Cuerpo -->
-      <tr><td align="center" style="padding:34px 28px 10px 28px;">
-        <div style="width:72px;height:72px;line-height:72px;border-radius:36px;background-color:#241447;border:1px solid #3b2570;font-size:34px;text-align:center;">🔑</div>
-        <h1 style="margin:20px 0 8px 0;font-size:24px;line-height:30px;color:#ffffff;">Recupera tu contraseña</h1>
-        <p style="margin:0;font-size:15px;line-height:23px;color:#c4b5e8;">Recibimos una solicitud para cambiar la contraseña de tu cuenta. Escribe este código en la app para elegir una nueva.</p>
-      </td></tr>
-      <!-- Código -->
-      <tr><td align="center" style="padding:22px 28px 6px 28px;">
-        <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#a78bfa;margin-bottom:10px;">Código para recuperar tu acceso</div>
-        <div style="display:inline-block;background-color:#241447;border:2px solid #8b5cf6;border-radius:18px;padding:16px 26px;font-family:'Courier New',Consolas,monospace;font-size:40px;font-weight:800;letter-spacing:12px;color:#ffffff;">{{ .Token }}</div>
-      </td></tr>
-      <tr><td align="center" style="padding:14px 28px 8px 28px;">
-        <p style="margin:0;font-size:14px;line-height:21px;color:#c4b5e8;">Escríbelo en la pantalla "Olvidé mi contraseña" de Spectrum. Vence en 1 hora.</p>
-      </td></tr>
-      <!-- Aviso -->
-      <tr><td style="padding:18px 28px 30px 28px;">
-        <div style="background-color:#1d1236;border-radius:14px;padding:14px 16px;font-size:13px;line-height:20px;color:#a99bd0;">
-          🔒 Nunca compartas este código con nadie. Spectrum jamás te lo pedirá por mensaje.<br>
-          Si tú no lo solicitaste, ignora este correo: tu cuenta sigue segura.
-        </div>
-      </td></tr>
-      <tr><td align="center" style="background-color:#10091f;padding:16px 24px;font-size:12px;color:#7d6fa3;">
-        Enviado a {{ .Email }} · © Spectrum
-      </td></tr>
-    </table>
-  </td></tr>
-</table>
+
+  <!-- Contenedor general del correo -->
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+         style="background-color:#0b0617;padding:28px 12px;">
+    <tr>
+      <td align="center">
+
+        <!-- Tarjeta principal -->
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+               style="max-width:520px;background-color:#160d2b;border:1px solid #2e1d57;border-radius:28px;overflow:hidden;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+
+          <!-- ================= CABECERA ================= -->
+          <tr>
+            <td align="center"
+                style="background-color:#8b5cf6;background-image:linear-gradient(135deg,#8b5cf6 0%,#ff3cac 100%);padding:30px 24px;">
+
+              <!-- Nombre de la aplicación -->
+              <div style="font-size:30px;font-weight:800;letter-spacing:1px;color:#ffffff;">
+                Spectrum
+              </div>
+
+              <!-- Eslogan -->
+              <div style="font-size:13px;color:#f3e8ff;margin-top:4px;">
+                Conecta con quien vibra en tu frecuencia
+              </div>
+
+            </td>
+          </tr>
+
+          <!-- ================= CONTENIDO PRINCIPAL ================= -->
+          <tr>
+            <td align="center" style="padding:34px 28px 10px 28px;">
+
+              <!-- Icono relacionado con recuperación de acceso -->
+              <div style="width:72px;height:72px;line-height:72px;border-radius:36px;background-color:#241447;border:1px solid #3b2570;font-size:34px;text-align:center;">
+                🔑
+              </div>
+
+              <!-- Título principal -->
+              <h1 style="margin:20px 0 8px 0;font-size:24px;line-height:30px;color:#ffffff;">
+                Recupera tu contraseña
+              </h1>
+
+              <!-- Explicación de la solicitud -->
+              <p style="margin:0;font-size:15px;line-height:23px;color:#c4b5e8;">
+                Recibimos una solicitud para cambiar la contraseña de tu cuenta.
+                Escribe este código en la app para elegir una nueva.
+              </p>
+
+            </td>
+          </tr>
+
+          <!-- ================= CÓDIGO DE RECUPERACIÓN ================= -->
+          <tr>
+            <td align="center" style="padding:22px 28px 6px 28px;">
+
+              <!-- Etiqueta descriptiva -->
+              <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#a78bfa;margin-bottom:10px;">
+                Código para recuperar tu acceso
+              </div>
+
+              <!-- Código dinámico generado por Supabase -->
+              <div style="display:inline-block;background-color:#241447;border:2px solid #8b5cf6;border-radius:18px;padding:16px 26px;font-family:'Courier New',Consolas,monospace;font-size:40px;font-weight:800;letter-spacing:12px;color:#ffffff;">
+                {{ .Token }}
+              </div>
+
+            </td>
+          </tr>
+
+          <!-- Información sobre dónde usar el código -->
+          <tr>
+            <td align="center" style="padding:14px 28px 8px 28px;">
+              <p style="margin:0;font-size:14px;line-height:21px;color:#c4b5e8;">
+                Escríbelo en la pantalla "Olvidé mi contraseña" de Spectrum.
+                Vence en 1 hora.
+              </p>
+            </td>
+          </tr>
+
+          <!-- ================= AVISO DE SEGURIDAD ================= -->
+          <tr>
+            <td style="padding:18px 28px 30px 28px;">
+
+              <div style="background-color:#1d1236;border-radius:14px;padding:14px 16px;font-size:13px;line-height:20px;color:#a99bd0;">
+
+                <!-- Recomendación de seguridad -->
+                🔒 Nunca compartas este código con nadie.
+                Spectrum jamás te lo pedirá por mensaje.
+                <br>
+
+                <!-- Caso en el que el usuario no solicitó el cambio -->
+                Si tú no lo solicitaste, ignora este correo:
+                tu cuenta sigue segura.
+
+              </div>
+
+            </td>
+          </tr>
+
+          <!-- ================= PIE DEL CORREO ================= -->
+          <tr>
+            <td align="center"
+                style="background-color:#10091f;padding:16px 24px;font-size:12px;color:#7d6fa3;">
+
+              <!-- Correo asociado a la solicitud -->
+              Enviado a {{ .Email }} · © Spectrum
+
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
 </body>
 </html>
