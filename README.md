@@ -111,79 +111,65 @@ VERSIÓN ACTUAL
 
 INSTALACIÓN
 
-Spectrum está disponible para Android mediante los paquetes publicados en GitHub Releases.
+Spectrum se distribuye como una aplicación Android (.apk) mediante itch.io.
 
 REQUISITOS
 
 - Android 8.0 o superior.
-- Conexión a Internet para usar las funciones sociales y sincronización de datos.
+- Conexión a Internet.
+- Espacio libre suficiente para instalar la aplicación.
 
 DESCARGA
 
-1. Ve a la sección Releases del repositorio.
-2. Descarga la versión más reciente del archivo APK.
-3. Espera a que finalice la descarga.
+1. Descarga el archivo APK desde esta página de itch.io.
+2. Espera a que finalice la descarga.
 
-INSTALAR EL APK
+INSTALACIÓN
 
 1. Abre el archivo APK descargado.
-2. Si Android lo solicita, permite la instalación desde fuentes externas.
-3. Pulsa "Instalar".
-4. Espera a que termine la instalación.
-5. Abre Spectrum.
+2. Si Android muestra una advertencia de seguridad, selecciona "Instalar igualmente" o permite la instalación desde fuentes externas.
+3. Espera a que termine la instalación.
+4. Abre Spectrum desde el menú de aplicaciones.
 
-PRIMER INICIO
+PRIMER USO
 
-Al abrir la aplicación podrás:
+Al iniciar la aplicación podrás:
 
-- Crear una cuenta nueva.
+- Crear una nueva cuenta.
 - Iniciar sesión con una cuenta existente.
-- Recuperar tu contraseña si la olvidaste.
+- Recuperar tu contraseña si es necesario.
 
-CONFIGURACIÓN RECOMENDADA
+RECOMENDACIONES
 
-Para disfrutar de todas las funciones se recomienda:
+Para aprovechar al máximo Spectrum:
 
-- Completar el perfil musical.
-- Añadir artistas y canciones favoritas.
-- Verificar el correo electrónico.
-- Activar la autenticación en dos pasos para mayor seguridad.
-
-ESCUCHANDO AHORA (ANDROID)
-
-Spectrum puede mostrar la música que estás escuchando mediante:
-
-- ListenBrainz.
-- Device Broadcast Status de Spotify.
-- Detección de reproducción en dispositivos Android compatibles.
-
-La disponibilidad de estas funciones puede variar según la configuración del dispositivo.
+- Completa tu perfil musical.
+- Agrega tus géneros, artistas y canciones favoritas.
+- Verifica tu correo electrónico.
+- Activa la autenticación en dos pasos para mayor seguridad.
+- Explora perfiles compatibles y participa en los juegos musicales.
 
 ACTUALIZACIONES
 
-Las nuevas versiones se publican en GitHub Releases.
+Las nuevas versiones se publicarán en esta misma página de itch.io.
 
 Para actualizar:
 
 1. Descarga la versión más reciente.
-2. Instálala sobre la versión anterior.
-3. Tus datos y configuración permanecerán intactos.
+2. Instálala sobre la versión actual.
+3. Tus datos y configuración se conservarán.
 
-PROBLEMAS FRECUENTES
+SOLUCIÓN DE PROBLEMAS
 
-La aplicación no se instala
+La aplicación no se instala:
 - Verifica que tu versión de Android sea compatible.
 - Comprueba que haya espacio disponible en el dispositivo.
 
-No puedo iniciar sesión
+No puedo iniciar sesión:
+- Asegúrate de tener conexión a Internet.
 - Verifica tu correo y contraseña.
-- Revisa tu conexión a Internet.
 - Utiliza la opción de recuperación de contraseña si es necesario.
 
-No aparecen resultados musicales
-- Comprueba tu conexión a Internet.
-- Intenta nuevamente más tarde.
+¿Necesitas ayuda?
 
-SOPORTE
-
-Si encuentras errores o deseas reportar un problema, utiliza la sección Issues del repositorio de GitHub.
+Si encuentras algún error o tienes sugerencias, puedes reportarlo a través de la sección de comentarios de itch.io o en el repositorio oficial del proyecto.rores o deseas reportar un problema, utiliza la sección Issues del repositorio de GitHub.
