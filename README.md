@@ -107,6 +107,83 @@ VERSIÓN ACTUAL
 
 1.1.0+6
 
-SLOGAN
+"Spectrum conecta personas a través de la música, convirtiendo los gustos musicales en experiencias sociales, juegos y nuevas amistades."
 
-Spectrum conecta personas a través de la música, convirtiendo los gustos musicales en experiencias sociales, juegos y nuevas amistades.
+INSTALACIÓN
+
+Spectrum está disponible para Android mediante los paquetes publicados en GitHub Releases.
+
+REQUISITOS
+
+- Android 8.0 o superior.
+- Conexión a Internet para usar las funciones sociales y sincronización de datos.
+
+DESCARGA
+
+1. Ve a la sección Releases del repositorio.
+2. Descarga la versión más reciente del archivo APK.
+3. Espera a que finalice la descarga.
+
+INSTALAR EL APK
+
+1. Abre el archivo APK descargado.
+2. Si Android lo solicita, permite la instalación desde fuentes externas.
+3. Pulsa "Instalar".
+4. Espera a que termine la instalación.
+5. Abre Spectrum.
+
+PRIMER INICIO
+
+Al abrir la aplicación podrás:
+
+- Crear una cuenta nueva.
+- Iniciar sesión con una cuenta existente.
+- Recuperar tu contraseña si la olvidaste.
+
+CONFIGURACIÓN RECOMENDADA
+
+Para disfrutar de todas las funciones se recomienda:
+
+- Completar el perfil musical.
+- Añadir artistas y canciones favoritas.
+- Verificar el correo electrónico.
+- Activar la autenticación en dos pasos para mayor seguridad.
+
+ESCUCHANDO AHORA (ANDROID)
+
+Spectrum puede mostrar la música que estás escuchando mediante:
+
+- ListenBrainz.
+- Device Broadcast Status de Spotify.
+- Detección de reproducción en dispositivos Android compatibles.
+
+La disponibilidad de estas funciones puede variar según la configuración del dispositivo.
+
+ACTUALIZACIONES
+
+Las nuevas versiones se publican en GitHub Releases.
+
+Para actualizar:
+
+1. Descarga la versión más reciente.
+2. Instálala sobre la versión anterior.
+3. Tus datos y configuración permanecerán intactos.
+
+PROBLEMAS FRECUENTES
+
+La aplicación no se instala
+- Verifica que tu versión de Android sea compatible.
+- Comprueba que haya espacio disponible en el dispositivo.
+
+No puedo iniciar sesión
+- Verifica tu correo y contraseña.
+- Revisa tu conexión a Internet.
+- Utiliza la opción de recuperación de contraseña si es necesario.
+
+No aparecen resultados musicales
+- Comprueba tu conexión a Internet.
+- Intenta nuevamente más tarde.
+
+SOPORTE
+
+Si encuentras errores o deseas reportar un problema, utiliza la sección Issues del repositorio de GitHub.
